@@ -1,0 +1,7 @@
+{
+  "name": "Agendei - Smart Booking System",
+  "description": "A comprehensive booking application with a dedicated professional management panel and a seamless customer booking experience, featuring smart scheduling and availability management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
